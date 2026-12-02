@@ -1,0 +1,23 @@
+# Environment files
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Python
+env/
+venv/
+**/env/
+**/venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# React
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# IDE
+.vscode/
