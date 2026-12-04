@@ -66,12 +66,12 @@ export function AuthProvider({ children }) {
     return res.data.user;
   };
 
-  const register = async (payload) => {
-    const res = await registerUser(payload);
-    setStoredTokens(res.data.tokens);
-    persistUser(res.data.user);
-    return res.data.user;
-  };
+  
+const register = async (payload) => {
+  const res = await registerUser(payload);
+  return res.data.user;
+};
+
 
   const logout = async () => {
     const tokens = getStoredTokens();

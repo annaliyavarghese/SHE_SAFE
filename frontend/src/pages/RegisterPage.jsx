@@ -27,7 +27,10 @@ export default function RegisterPage() {
     setSubmitting(true);
     try {
       await register(form);
-      navigate("/dashboard");
+      navigate("/login", {
+  replace: true,
+  state: { message: "Registration successful! Please login with your account." },
+});
     } catch (err) {
       setError(extractErrorMessage(err, "Registration failed. Check your details."));
     } finally {
